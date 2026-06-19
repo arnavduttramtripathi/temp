@@ -1,0 +1,17 @@
+{
+  "name": "jatin-portfolio",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "experience-script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "pdf-img-convert": "^1.2.1",
+    "pdf-to-img": "^5.0.0"
+  }
+}
