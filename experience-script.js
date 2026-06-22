@@ -71,7 +71,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const metricsData = {
         before: {
-            cpl: '$16.50',
+            cpl: '₹16.50',
             ctr: '1.2%',
             leads: '120',
             fillCpl: '35%',
@@ -82,7 +82,7 @@ document.addEventListener('DOMContentLoaded', () => {
             lblLeads: '25% Volume'
         },
         after: {
-            cpl: '$6.20',
+            cpl: '₹6.20',
             ctr: '3.9%',
             leads: '480',
             fillCpl: '90%',
